@@ -1,0 +1,48 @@
+{
+  "name": "dsh-cancel-reason",
+  "version": "0.2.0",
+  "private": true,
+  "description": "Ask why a command was stopped and return that reason inside its tool result.",
+  "type": "module",
+  "main": "index.js",
+  "icon": "./icon.svg",
+  "author": "heipiao233",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/heipiao233/dsh-cancel-reason.git"
+  },
+  "homepage": "https://github.com/heipiao233/dsh-cancel-reason#readme",
+  "bugs": {
+    "url": "https://github.com/heipiao233/dsh-cancel-reason/issues"
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "cancel",
+    "stop",
+    "reason"
+  ],
+  "scripts": {
+    "test": "node test/logic.mjs"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Cancel with a reason",
+    "description": "Ask why a running command was stopped and return the reason inside that command's tool result."
+  }
+}
